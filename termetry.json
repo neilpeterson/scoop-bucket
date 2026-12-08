@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/neilpeterson/termetry/releases/download/v0.1.0/termetry_0.1.0_windows_amd64.zip",
+            "bin": [
+                "termetry.exe"
+            ],
+            "hash": "27701508fd26fc87df8dff90d2833828428dc9e9c4f0899ec60313ec4eedf0f4"
+        },
+        "arm64": {
+            "url": "https://github.com/neilpeterson/termetry/releases/download/v0.1.0/termetry_0.1.0_windows_arm64.zip",
+            "bin": [
+                "termetry.exe"
+            ],
+            "hash": "f5271ff03f1404eb333578090b0f16f704b01a822395ce4758db97d72ed06997"
+        }
+    },
+    "homepage": "https://github.com/neilpeterson/termetry",
+    "license": "Apache-2.0",
+    "description": "Terminal dashboards for your telemetry, starting with Azure Monitor and Log Analytics"
+}
