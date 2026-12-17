@@ -1,19 +1,19 @@
 {
-    "version": "0.26.0",
+    "version": "0.27.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/neilpeterson/termetry/releases/download/v0.26.0/termetry_0.26.0_windows_amd64.zip",
+            "url": "https://github.com/neilpeterson/termetry/releases/download/v0.27.0/termetry_0.27.0_windows_amd64.zip",
             "bin": [
                 "termetry.exe"
             ],
-            "hash": "f68ee6b8c11281c1bf3809a2f674a8e2696ec2afd25e7e64f7db648ec9ce32ab"
+            "hash": "3f78b84d2c56c3796c9d1a43d2ba4bcd9e1d629f22aa0862da97b6a769ad1f1a"
         },
         "arm64": {
-            "url": "https://github.com/neilpeterson/termetry/releases/download/v0.26.0/termetry_0.26.0_windows_arm64.zip",
+            "url": "https://github.com/neilpeterson/termetry/releases/download/v0.27.0/termetry_0.27.0_windows_arm64.zip",
             "bin": [
                 "termetry.exe"
             ],
-            "hash": "831452442b6a052f777c6e386186b42a44d7c583382ef597fb186055cf94b41f"
+            "hash": "3b3443aaffebea811e496cc806cada2aee991c615d2412df402b0a9d6496cde6"
         }
     },
     "homepage": "https://github.com/neilpeterson/termetry",
